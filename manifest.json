@@ -1,0 +1,6 @@
+{
+  "manifest_version": 3,
+  "name": "Salesforce Image Paste",
+  "version": "1.0",
+  "description": "Detects if an image is being pasted on SF and makes sure the image is posted unlike default behaviour of SF which shows a warning saying 'please use the image upload option'"
+}
